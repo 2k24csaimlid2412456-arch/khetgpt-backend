@@ -117,3 +117,10 @@ false-certain answer.
 ## License
 
 Built for HackIndia Lucknow 2026.
+
+## Frontend
+
+The website that talks to this API lives in a separate repo:
+https://github.com/2k24csaimlid2412456-arch/khetgpt-frontend
+
+Run this backend first, then serve the frontend on port 5600 (see its README).
